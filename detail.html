@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Country Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        #countryInfo {
+            padding-top: 20px;
+        }
+        #countryInfo h2 {
+            text-align: center;
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .info-item {
+            padding: 10px;
+            border-left: 3px solid #007bff;
+            background-color: #e9f0ff;
+            border-radius: 4px;
+        }
+        .info-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #0056b3;
+        }
+        .flags {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .flags img {
+            max-height: 50px;
+            margin: 0 10px;
+            border: 1px solid #ccc;
+        }
+        .action-buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+        #itineraryBtn {
+            padding: 12px 25px;
+            background-color: #ffc107;
+            color: #343a40;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 16px;
+        }
+        #itineraryBtn:hover {
+            background-color: #e0a800;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="countryInfo">
+            <p style="text-align: center; color: #6c757d;">Loading country data...</p>
+        </div>
+
+        <div class="action-buttons">
+            <button id="itineraryBtn" style="display: none;">Manage Travel Itineraries</button>
+        </div>
+    </div>
+
+    <script src="detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer - Main Search</title>
+    <style>
+        #banner-container {
+            height: 200px;
+            width: 100%;
+            background-image: url('../images/Obraz cesta okolo sveta.jpg');
+            background-size: cover;
+            background-position: center 30%;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        #banner-container h1 {
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 1.0);
+            font-size: 40px;
+            margin: 0;
+            padding: 0;
+            border-bottom: none;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .search-area {
+            display: flex;
+            gap: 10px;
+            margin: 30px auto;
+            justify-content: center;
+            max-width: 500px;
+        }
+        #countryInput {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            flex-grow: 1;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #1e7e34;
+        }
+        #loadingMsg {
+            margin-top: 20px;
+            color: #007bff;
+        }
+        #recentSearches {
+            text-align: left;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        #recentSearches h3 {
+            color: #343a40;
+            margin-bottom: 15px;
+        }
+        .recent-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+            padding: 10px;
+            margin-bottom: 8px;
+            background-color: #f8f9fa;
+            border-left: 5px solid #007bff;
+            border-radius: 4px;
+        }
+        .recent-item-info {
+            display: flex;
+            align-items: center;
+            cursor: pointer; 
+            flex-grow: 1;
+        }
+        .recent-item-info:hover {
+             background-color: #e9ecef;
+        }
+        .recent-item img {
+            width: 30px;
+            height: 20px;
+            border: 1px solid #ccc;
+            margin-right: 15px;
+        }
+        .recent-item span {
+            font-weight: bold;
+            color: #212529;
+        }
+        .delete-recent-btn {
+            background-color: #dc3545;
+            padding: 5px 10px;
+            font-size: 12px;
+            transition: background-color 0.2s;
+        }
+        .delete-recent-btn:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="banner-container">
+        <h1>WORLD EXPLORER 🌎</h1>
+    </div>
+
+    <div class="container">
+        <h2>Start Your Journey: Find a Country</h2>
+        
+        <div class="search-area">
+            <input type="text" id="countryInput" placeholder="Enter country name (e.g., Malaysia)">
+            <button id="searchBtn">Search</button>
+        </div>
+        
+        <p id="loadingMsg"></p>
+
+        <div id="recentSearches">
+            <h3>Recently Viewed Countries</h3>
+            <div id="recentContainer">
+                <p style="text-align: center; color: #6c757d;">No recent searches yet.</p>
+            </div>
+        </div>
+        
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
